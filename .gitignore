@@ -78,6 +78,10 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# Local OS/session files
+.DS_Store
+.Rhistory
+
 # IPython
 profile_default/
 ipython_config.py
